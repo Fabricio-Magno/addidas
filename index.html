@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./lib/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/mainadd.css">
+    <title>Loja Addidas</title>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="navbar navbar-expand-lg"> <!-- navbar-expand-lg faz com que o menu se expanda em telas grandes -->
+            <div class="container"> <!-- deixa a area visivel centralizada-->
+                <h1 >Addidas</h1>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"> <!-- Botão hamburguer--> <!-- o target linka o botao com o que deve ser aberto -->
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <nav class="navbar-collapse collapse" id="menu"> <!-- o id é usado para linkar o botao com o que deve aparecer no pop-up--> <!-- justify-content-end alinha os itens do menu à direita -->
+                    <ul class="nav navbar-nav nav-pills"> <!-- deixa os itens do menu um embaixo do outro (navbar-nav)-->
+                        <li class="nav-item">
+                            <a class="nav-link active"  href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"  href="#ofertas">Ofertas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"  href="#promocoes">Promoções</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"  href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </nav>
+                <button id="btn-login" class="btn btn-warning">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <div data-bs-spy="scroll" data-bs-target="#cabecalho">
+            
+            <section id="home">
+                <h2>Conheça a nossas lojas</h2>
+                <div class="row">
+                    <div class="col-4">
+                        <article class="card">
+                            <div id="carousel-lojas" class="carousel slide" data-bs-ride="carousel"> <!-- o "carousel-fade"é para mudar a animação que esta no carrosel-->
+                                <div class="carousel-inner"> <!--A propriedade innerHTML é um comando do JavaScript. Ele permite ler ou alterar todo o código HTML dentro de um elemento na página-->
+                                    <div class="carousel-item active"> 
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Primeiro Slide</h5>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" >
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Segundo Slide</h5>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" >
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Terceiro Slide</h5>
+                                        </div>
+                                    </div>
+                                    <button class="carousel-control-prev" type="button" data-bs-target="#carousel-lojas" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon"></span> <!-- o span é para colocar a seta do lado esquerdo do carrosel-->
+                                    </button>
+                                    <button class="carousel-control-next" type="button" data-bs-target="#carousel-lojas" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon"></span> <!-- o span é para colocar a seta do lado direito do carrosel-->
+                                        <span class="visually-hidden"></span>
+                                    </button>
+                                    <div class="carousel-indicators"> <!-- Aqui fica o comendo para mostrar qual slide esta passando no momento-->
+                                        <button type="button" data-bs-target="#carousel-lojas" data-bs-slide-to="0" class="active"></button> <!-- atributo que tem a funcao que diz ao BS onde ir-->
+                                        <button type="button" data-bs-target="#carousel-lojas" data-bs-slide-to="1"></button> <!-- o class=active indica que ele é o elemento ativo, quando a apg é carregada -->
+                                        <button type="button" data-bs-target="#carousel-lojas" data-bs-slide-to="2"></button>
+                                    </div>
+                                </div>
+                            </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Card Title</h4>
+                                    <p class="card-text">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.   
+                                    </p>
+                                    <a href="#" class="btn btn-primary">Saiba Mais</a>
+                                </div>
+                        </article>
+                    </div> 
+
+
+                     <div class="col-4">
+                        <article class="card">
+                            <div id="carousel-lojas2" class="carousel slide" data-bs-ride="carousel"> <!-- o "carousel-fade"é para mudar a animação que esta no carrosel-->
+                                <div class="carousel-inner"> <!--A propriedade innerHTML é um comando do JavaScript. Ele permite ler ou alterar todo o código HTML dentro de um elemento na página-->
+                                    <div class="carousel-item active"> 
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Primeiro Slide</h5>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" >
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Segundo Slide</h5>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" >
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Terceiro Slide</h5>
+                                        </div>
+                                    </div>
+                                    <button class="carousel-control-prev" type="button" data-bs-target="#carousel-lojas2" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon"></span> <!-- o span é para colocar a seta do lado esquerdo do carrosel-->
+                                    </button>
+                                    <button class="carousel-control-next" type="button" data-bs-target="#carousel-lojas2" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon"></span> <!-- o span é para colocar a seta do lado direito do carrosel-->
+                                        <span class="visually-hidden"></span>
+                                    </button>
+                                    <div class="carousel-indicators"> <!-- Aqui fica o comendo para mostrar qual slide esta passando no momento-->
+                                        <button type="button" data-bs-target="#carousel-lojas2" data-bs-slide-to="0" class="active"></button> <!-- atributo que tem a funcao que diz ao BS onde ir-->
+                                        <button type="button" data-bs-target="#carousel-lojas2" data-bs-slide-to="1"></button> <!-- o class=active indica que ele é o elemento ativo, quando a apg é carregada -->
+                                        <button type="button" data-bs-target="#carousel-lojas2" data-bs-slide-to="2"></button>
+                                    </div>
+                                </div>
+                            </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Card Title</h4>
+                                    <p class="card-text">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.   
+                                    </p>
+                                    <a href="#" class="btn btn-primary">Saiba Mais</a>
+                                </div>
+                        </article>
+                    </div> 
+
+                     <div class="col-4">
+                        <article class="card">
+                            <div id="carousel-lojas3" class="carousel slide" data-bs-ride="carousel"> <!-- o "carousel-fade"é para mudar a animação que esta no carrosel-->
+                                <div class="carousel-inner"> <!--A propriedade innerHTML é um comando do JavaScript. Ele permite ler ou alterar todo o código HTML dentro de um elemento na página-->
+                                    <div class="carousel-item active"> 
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Primeiro Slide</h5>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" >
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Segundo Slide</h5>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" >
+                                        <img class="d-block w-100" src="./imagens/adiddas.jpg" />
+                                        <div class="carousel-caption"> <!-- caption é para adicionar um texto sobre a imagem -->
+                                            <h5>Terceiro Slide</h5>
+                                        </div>
+                                    </div>
+                                    <button class="carousel-control-prev" type="button" data-bs-target="#carousel-lojas3" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon"></span> <!-- o span é para colocar a seta do lado esquerdo do carrosel-->
+                                    </button>
+                                    <button class="carousel-control-next" type="button" data-bs-target="#carousel-lojas3" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon"></span> <!-- o span é para colocar a seta do lado direito do carrosel-->
+                                        <span class="visually-hidden"></span>
+                                    </button>
+                                    <div class="carousel-indicators"> <!-- Aqui fica o comendo para mostrar qual slide esta passando no momento-->
+                                        <button type="button" data-bs-target="#carousel-lojas3" data-bs-slide-to="0" class="active"></button> <!-- atributo que tem a funcao que diz ao BS onde ir-->
+                                        <button type="button" data-bs-target="#carousel-lojas3" data-bs-slide-to="1"></button> <!-- o class=active indica que ele é o elemento ativo, quando a apg é carregada -->
+                                        <button type="button" data-bs-target="#carousel-lojas3" data-bs-slide-to="2"></button>
+                                    </div>
+                                </div>
+                            </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Card Title</h4>
+                                    <p class="card-text">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.   
+                                    </p>
+                                    <a href="#" class="btn btn-primary">Saiba Mais</a>
+                                </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="ofertas">
+            <h2>Ofertas</h2>
+        </section>
+
+
+        <section id="promocoes">
+            <h2>Promoções</h2>
+        </section>
+
+
+
+        <section id="contato">
+            <h2>Entre com contato com a nossa equipe</h2>
+        </section>
+            
+    </div>
+
+    <script src="./lib/bootstrap.bundle.min.js"></script>
+
+        
+</body>
+</html>

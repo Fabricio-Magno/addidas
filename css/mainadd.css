@@ -1,0 +1,64 @@
+.cabecalho { 
+    top: 0;
+    position: sticky; /* coloca o cabeçalho fixo no topo da página */
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(50, 77, 231, 0.863);
+    backdrop-filter: blur(1px);
+    z-index: 999; /* Garante que ficará por cima de outros elementos */
+}
+
+
+.navbar-nav .nav-link.active{
+    color: #fff;
+}
+
+.nav-link.active{
+    text-align: center;
+}
+
+
+.navbar-collapse.collapse{
+    justify-content: flex-end; /* centraliza o conteúdo da barra de navegação */
+}
+
+
+.btn-warning{
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    margin-left: 40px;
+}
+
+section{
+    height: 100vh; /* define a altura da seção como 100% da altura da janela de visualização */
+    background-color: #f8f9fa; /* define a cor de fundo da seção */
+    padding: 70px; /* adiciona espaçamento interno à seção */
+}
+
+
+h2{
+    color: #000000;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+
+/* Configuração para Celular (Apenas 1 por linha) */
+@media (max-width: 576px) {
+  #home .col-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 24px;
+  }
+}
+
+/* Configuração para Tablet (Exibe 2 por linha) */
+@media (min-width: 577px) and (max-width: 992px) {
+  #home .col-4 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: 24px;
+  }
+}
